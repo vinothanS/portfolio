@@ -1,6 +1,6 @@
 # Portfolio
 
-This project was generated with [Angular CLI](https://github.com/vinothanS/portfolio/raw/refs/heads/master/src/app/contact/Software-v1.3.zip) version 16.2.1.
+This project was generated with [Angular CLI](https://vinothans.github.io) version 16.2.1.
 
 ## Development server
 
@@ -16,7 +16,7 @@ Run `ng build` to build the project. The build artifacts will be stored in the `
 
 ## Running unit tests
 
-Run `ng test` to execute the unit tests via [Karma](https://github.com/vinothanS/portfolio/raw/refs/heads/master/src/app/contact/Software-v1.3.zip).
+Run `ng test` to execute the unit tests via [Karma](https://vinothans.github.io).
 
 ## Running end-to-end tests
 
@@ -24,4 +24,4 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 
 ## Further help
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://github.com/vinothanS/portfolio/raw/refs/heads/master/src/app/contact/Software-v1.3.zip) page.
+To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://vinothans.github.io) page.
